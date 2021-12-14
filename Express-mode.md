@@ -1,6 +1,6 @@
 The Express mode has been thought to provide:
 
-* the ability to showcase Torino, without requiring the configuration of a whole system (PostgreSQL dbs, app registrations, etc.)
+* the ability to showcase Torino, without requiring the configuration of a whole system (PostgreSQL db, app registrations, etc.)
 * the ability to run a local instance, simply starting a Docker container
 
 Even though the system was not designed primarily to work this way, running the system in Express mode might still make sense for personal use, or use on a small scale within a intranet.
