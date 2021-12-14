@@ -39,3 +39,12 @@ docker run --rm --name "torinodemo" \
 Using a SQLite database can be a viable solution for personal use, or for intranet solutions, and has the benefit that more features can be enabled in the future for the system: for example support for searching by file name, and different queries that are not supported by the Table API; without adding the complexity of handling a PostgreSQL database.
 
 **The instructions are for the Unix bash, but they can be easily adapted by Windows users**.
+
+## Enabling Azure Application Insights
+To enable the integration with an Azure Application Insights service, use the following environmental variable when starting the Docker container:
+
+```bash
+-e APP_MONITORING_KEY="<INSTRUMENTATION_KEY>"
+```
+
+The system collects logs of the API, performance metrics of the Storage dependencies, pictures resizing, and all queries executed by SQLAlchemy.
