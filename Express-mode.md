@@ -8,9 +8,9 @@ Even though the system was not designed to work primarily this way, running the 
 This page provides some more details about how to run the system this way.
 
 ## How to run Torino in Express mode, using SQLite and persisting the db
-If, for any reason, you wish to run an instance of Torino locally or inside a intranet, using a SQLite database for the persistence layer of the virtual file system instead of the Table API of the Storage Account, do the following to persist your database across docker updates:
+If, for any reason, it is desired to run an instance of Torino using a SQLite database for the persistence layer of the virtual file system instead of the Table API of the Storage Account, do the following to persist your database across docker updates:
 
-Create a folder for torino in your `$HOME`:
+Create a folder for Torino in your `$HOME`:
 
 ```bash
 mkdir $HOME/.torino
