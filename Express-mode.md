@@ -22,7 +22,7 @@ Download a current copy of the database from the docker image:
 docker cp $(docker create --rm robertoprevato/torino:latest):/home/torino.db ~/.torino/torino.db
 ```
 
-> 💡 In alternative, it is possible to create one using `alembic upgrade head` from a clean clone of the repository, as long as `alembic.ini` has the connection string for SQLite
+> 💡 In alternative, it is possible to create one using `alembic upgrade head` from a clean clone of the repository, having prepared a Python virtual environment
 
 Run a Docker container that mounts the SQLite `torino.db` from your host to the `/home/torino.db` path of the container.
 
