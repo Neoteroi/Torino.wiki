@@ -25,4 +25,4 @@ docker run -p 8080:80 \
 ```
 
 # Configuring a development environment
-Watch the following video tutorial, which presents Torino and explains how to configure a development environment, to know how to run the solution locally: _[Presenting Torino: configuring a development environment.](https://youtu.be/rxcj0HwfevM)_.
+Watch the following video tutorial, which presents Torino and explains how to configure a development environment, to know how to run the solution locally: _[Presenting Torino: configuring a development environment](https://youtu.be/rxcj0HwfevM)_.
