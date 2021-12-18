@@ -96,7 +96,7 @@ az group create --location "westeurope" --name $RG
 Create credentials to automate deployments from GitHub Workflows:
 
 ```bash
-SUBSCRIPTION_ID="3756d039-9ddf-4efc-9eec-11dec0d9ff59"
+SUBSCRIPTION_ID="<YOUR_SUBSCRIPTION_ID>"
 # subscription id can be found using `az account show`
 
 # generate deployment credentials
