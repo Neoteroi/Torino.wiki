@@ -7,6 +7,8 @@ Read for more information:
 * [Additional considerations](./Additional-Considerations)
 
 ---
+## Tutorials
+
 The following video tutorials have been created, based on this project:
 
 * [Presenting Torino: configuring a development environment.](https://youtu.be/rxcj0HwfevM)
