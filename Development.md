@@ -7,6 +7,21 @@
 * nvm (recommended)
 * Visual Studio Code
 
+### Requirements to install the dependencies
+
+#### Windows
+Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
+#### Linux
+
+Refer to the contents of the provided `Dockerfile` for a reference of required packages to compile all dependencies.
+In general, tools to compile C libraries are necessary, packages required by Pillow to handle JPEGs, and SQLite.
+
+```bash
+libjpeg-dev
+zlib1g-dev
+```
+
 ### Using PostgreSQL
 
 This page documents how to connect to a development instance of the PostgreSQL
