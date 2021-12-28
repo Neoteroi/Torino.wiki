@@ -55,7 +55,8 @@ environment:
 
 | Secret name                 | Description                                                                 |
 | --------------------------- | --------------------------------------------------------------------------- |
-| DEV_AZURE_SUBSCRIPTION (?)  | Azure subscription ID for the DEV environment.                              |
+| PROJECT_NAME                | Name of the project. This is used when configuring Azure services.          |
+| DEV_AZURE_SUBSCRIPTION      | Azure subscription ID for the DEV environment.                              |
 | DEV_AZURE_CREDENTIALS       | Deployment credentials scoped for the DEV resource group.                   |
 | DEV_DB_MIGCONNSTRING        | Connection string used for database migrations.                             |
 | DEV_DBSA_PASSWORD           | DBA password used to create services in Azure (used in the ARM deployment). |
