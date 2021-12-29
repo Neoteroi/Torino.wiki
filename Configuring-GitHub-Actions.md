@@ -53,14 +53,13 @@ this approach is not described here (the core concepts don't vary).
 The following table lists the secrets that are required for a single `DEV`
 environment:
 
-| Secret name                 | Description                                                                 |
-| --------------------------- | --------------------------------------------------------------------------- |
-| PROJECT_NAME                | Name of the project. This is used when configuring Azure services.          |
-| DEV_AZURE_SUBSCRIPTION      | ID of the Azure subscription for the DEV environment (GUID).                |
-| DEV_AZURE_CREDENTIALS       | Deployment credentials scoped for the DEV resource group.                   |
-| DEV_DB_MIGCONNSTRING        | Connection string used for database migrations.                             |
-| DEV_DBSA_PASSWORD           | DBA password used to create services in Azure (used in the ARM deployment). |
-| DEV_API_APP_REGISTRATION_ID | App registration ID for the API.                                            |
+| Secret name            | Description                                                        |
+| ---------------------- | ------------------------------------------------------------------ |
+| PROJECT_NAME           | Name of the project. This is used when configuring Azure services. |
+| DEV_AZURE_SUBSCRIPTION | ID of the Azure subscription for the DEV environment (GUID).       |
+| DEV_AZURE_CREDENTIALS  | Deployment credentials scoped for the DEV resource group.          |
+| DEV_DBSA_PASSWORD      | DBA password used to create services in Azure.                     |
+| DEV_DBAPP_PASSWORD     | DB password for the web app's user (with lower privileges).        |
 
 #### Generating deployment credentials
 
